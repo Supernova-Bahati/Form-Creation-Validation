@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', function () {
             messages.push("Password must be at least 8 characters long.");
         }
 
+        // Feedback Display Logic
         feedbackDiv.style.display = "block";
 
         if (isValid) {
@@ -40,6 +41,5 @@ document.addEventListener('DOMContentLoaded', function () {
             feedbackDiv.innerHTML = messages.join("<br>");
             feedbackDiv.style.color = "#dc3545";
         }
-
     });
 });
